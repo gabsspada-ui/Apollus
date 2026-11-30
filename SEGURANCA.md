@@ -1,6 +1,6 @@
 # Apollus · Relatório de segurança (pentest) e publicação
 
-Data: 30/11/2026 · Escopo: site (`index.html`, `app.js`), banco (`supabase/schema.sql`), função `simular-pix` e configuração de hospedagem (`_headers`).
+Data: 30/11/2026 · Escopo: site (`index.html`, `app.js`), banco (`schema.sql`), função `simular-pix` e configuração de hospedagem (`_headers`).
 
 ## Resumo
 
